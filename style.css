@@ -1,0 +1,46 @@
+:root {
+    --farbe: #1f4e9e;
+}
+
+body {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 80px 24px;
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #14262b;
+    background: #eef2f1;
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: 48px;
+    line-height: 1.1;
+}
+
+p {
+    margin: 0 0 32px;
+}
+
+input,
+button {
+    padding: 14px 18px;
+    font: inherit;
+    border: 2px solid var(--farbe);
+    border-radius: 6px;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+    background: white;
+}
+
+button {
+    color: white;
+    background: var(--farbe);
+    font-weight: 600;
+    cursor: pointer;
+}
