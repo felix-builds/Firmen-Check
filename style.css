@@ -44,3 +44,46 @@ button {
     font-weight: 600;
     cursor: pointer;
 }
+section {
+    margin-top: 56px;
+}
+
+h2 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+section p {
+    margin-bottom: 16px;
+}
+
+a {
+    color: var(--farbe);
+}
+
+label {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #c5d0ce;
+    cursor: pointer;
+}
+
+label input {
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    flex-shrink: 0;
+    accent-color: var(--farbe);
+}
+
+#auswerten {
+    margin-top: 24px;
+}
+
+li {
+    margin-bottom: 8px;
+}

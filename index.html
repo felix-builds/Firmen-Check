@@ -9,7 +9,25 @@
 <body>
     <h1>Firmen-Check</h1>
     <p>Finde heraus, was auf der Website deines Betriebs gut läuft und was du verbessern kannst.</p>
-    <input type="text" placeholder="www.beispiel.at">
-    <button>Prüfen</button>
+
+    <form id="formular">
+        <input type="text" id="adresse" placeholder="www.beispiel.at" aria-label="Adresse der Website" required>
+        <button>Prüfen</button>
+    </form>
+
+    <section id="checkliste" hidden>
+        <h2 id="titel"></h2>
+        <p><a id="link" target="_blank" rel="noopener">Website öffnen</a> und abhaken, was stimmt.</p>
+        <div id="fragen"></div>
+        <button type="button" id="auswerten">Auswerten</button>
+    </section>
+
+    <section id="ergebnis" hidden>
+        <h2 id="punkte"></h2>
+        <p id="fazit"></p>
+        <ul id="tipps"></ul>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
