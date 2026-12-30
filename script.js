@@ -60,3 +60,11 @@ document.getElementById("auswerten").addEventListener("click", function () {
     ergebnis.hidden = false;
     ergebnis.scrollIntoView({ behavior: "smooth" });
 });
+
+// Klick auf "Bericht drucken": Ergebnis aktualisieren, Datum eintragen, drucken
+document.getElementById("drucken").addEventListener("click", function () {
+    document.getElementById("auswerten").click();
+    document.getElementById("datum").textContent =
+        "Geprüft am " + new Date().toLocaleDateString("de-AT");
+    window.print();
+});

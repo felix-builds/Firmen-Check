@@ -87,3 +87,32 @@ label input {
 li {
     margin-bottom: 8px;
 }
+
+/* Nur beim Drucken: Eingabe, Knöpfe und Hinweise ausblenden */
+@media print {
+    body {
+        padding: 0;
+        font-size: 12pt;
+        background: white;
+    }
+
+    body > p,
+    form,
+    button,
+    #checkliste p {
+        display: none;
+    }
+
+    section {
+        margin-top: 24px;
+    }
+
+    label {
+        padding: 6px 0;
+    }
+
+    label,
+    li {
+        break-inside: avoid;
+    }
+}
