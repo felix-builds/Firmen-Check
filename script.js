@@ -4,7 +4,10 @@ const fragen = [
     { frage: "Es gibt eine Datenschutzerklärung.", tipp: "Datenschutzerklärung ergänzen und verlinken." },
     { frage: "Die Telefonnummer lässt sich am Handy antippen.", tipp: "Telefonnummer antippbar machen, damit Kunden sofort anrufen können." },
     { frage: "Die Seite ist am Handy gut lesbar.", tipp: "Darstellung am Handy verbessern, viele Kunden suchen unterwegs." },
-    { frage: "Die Öffnungszeiten sind leicht zu finden.", tipp: "Öffnungszeiten gut sichtbar auf die Startseite setzen." }
+    { frage: "Die Öffnungszeiten sind leicht zu finden.", tipp: "Öffnungszeiten gut sichtbar auf die Startseite setzen." },
+    { frage: "Das Design wirkt modern und die Inhalte sind aktuell.", tipp: "Design auffrischen und alte Fotos, Texte und Jahreszahlen ersetzen." },
+    { frage: "Bei der Google-Suche nach Beruf und Ort steht der Betrieb auf der ersten Seite.", tipp: "Google-Profil pflegen und eigene Seiten für Leistungen und Orte anlegen." },
+    { frage: "Die Startseite ist am Handy in etwa 3 Sekunden geladen.", tipp: "Ladezeit verkürzen, zum Beispiel mit kleineren Bildern." }
 ];
 
 const checkliste = document.getElementById("checkliste");
